@@ -167,7 +167,8 @@ credentials, device identifiers, addresses or raw captures; use invented values.
 ### Releasing
 
 1. Bump `version` in `package.json` in the pull request and merge it once CI is
-   green.
+   green. Follow Companion's [module versioning](https://companion.free/for-developers/git-workflows/versioning/#version-of-modules):
+   new features need a minor bump, fixes alone a patch.
 2. Wait for CI on the merge commit. Tags here cannot be moved or deleted, so a
    bad release is fixed with a new version.
 3. Publish a GitHub release named `Apple TV X.Y.Z` with tag `vX.Y.Z` on that
